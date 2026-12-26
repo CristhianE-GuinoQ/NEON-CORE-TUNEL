@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neon Core Tunnel</title>
+<style>
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#000}
+main{width:100%;height:100%;height:100dvh;position:relative;overflow:hidden}
+canvas{position:absolute;inset:0;display:block;width:100%;height:100%;touch-action:manipulation;outline:0}
+canvas:focus-visible{outline:0}
+
+</style></head>
+<body><main><canvas id="scene" tabindex="0" role="img" aria-label="Ojo ASCII animado. El ojo sigue el puntero; toca para enviar una onda."></canvas></main>
+<audio id="soundtrack" src="./assets/music.mp3" preload="auto" loop hidden></audio>
+<script src="./visual-cues.js?v=reference" defer></script>
+<script src="./tunnel.js?v=reference-dense-tunnel" defer></script></body></html>

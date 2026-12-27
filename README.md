@@ -8,6 +8,8 @@ Experiencia audiovisual ASCII interactiva, desarrollada con HTML, CSS, JavaScrip
 
 El GIF muestra un ciclo de la animación. La versión web genera los caracteres y el movimiento en tiempo real; no reproduce el GIF ni un video. El GIF no contiene sonido.
 
+**[🌐 Ver demostración](https://cristhiane-guinoq.github.io/NEON-CORE-TUNEL/)**
+
 ## Cómo ejecutarlo
 
 1. Descarga y descomprime el ZIP completo (no abras el HTML dentro del archivo comprimido).

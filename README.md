@@ -6,17 +6,7 @@ Experiencia audiovisual ASCII interactiva, desarrollada con HTML, CSS, JavaScrip
 
 ![Neon Core Tunnel: ciclo completo de la animación ASCII](docs/neon-core-tunnel.gif)
 
-El GIF muestra un ciclo de la animación. La versión web genera los caracteres y el movimiento en tiempo real; no reproduce el GIF ni un video. El GIF no contiene sonido.
-
 **[🌐 Ver demostración](https://cristhiane-guinoq.github.io/NEON-CORE-TUNEL/)**
-
-## Cómo ejecutarlo
-
-1. Descarga y descomprime el ZIP completo (no abras el HTML dentro del archivo comprimido).
-2. Entra en la carpeta `NEON-CORE-TUNNEL` y abre `index.html` con Chrome, Edge, Firefox u otro navegador moderno.
-3. Si el navegador bloquea el sonido automático, haz un clic o toca una vez la escena. La música se incorpora en el punto de la animación que está transcurriendo y continúa en bucle.
-
-No hace falta instalar Node.js, Python, FFmpeg, bibliotecas ni un servidor para la experiencia web. Conserva los archivos y carpetas juntos.
 
 ## Características
 
@@ -43,14 +33,6 @@ No hace falta instalar Node.js, Python, FFmpeg, bibliotecas ni un servidor para 
 
 Los dos archivos Python se conservan tal como fueron entregados. Son el renderizador original de video, no dependencias de la aplicación web. Su ejecución independiente utiliza Python, NumPy, Pillow y FFmpeg; no se necesitan para abrir `index.html`.
 
-## Publicación en GitHub Pages
-
-1. Crea un repositorio de GitHub y sube **el contenido de esta carpeta**, incluidos `assets/`, `docs/` y `src/`; `index.html` y `README.md` deben quedar en la raíz.
-2. En el repositorio, entra en **Settings → Pages**.
-3. En **Build and deployment**, selecciona **Deploy from a branch**, la rama `main` y la carpeta `/ (root)`. Guarda.
-4. Abre la dirección que GitHub Pages muestre cuando termine la publicación.
-
-El GIF del README usa una ruta relativa, por lo que GitHub lo mostrará directamente al subir todos los archivos. La web no necesita un proceso de compilación ni un backend. La reproducción automática con sonido depende de los permisos del navegador.
 
 ## Autor
 
